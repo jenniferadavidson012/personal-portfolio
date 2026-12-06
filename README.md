@@ -2,7 +2,7 @@
 ## Project Purpose
 This repository contains the complete project management documentation and two-page portfolio website for my final project. The website showcases my academic background in Interdisciplinary Studies (Human Development, Computer Application, and Organizational Leadership), my experience in special education, and my web development skills. 
 ## Live Website
-* **View Live Portfolio:**[Personal Portfolio Website] (https://github.io)
+* **View Live Portfolio:[Personal Portfolio Website] (https://github.io)
   ## Project Documentation ('docs/')
   * [Project Scope Statement](doc/scope.md)
   * [Project Plan & Rick Analysis](doc/plan.md)
