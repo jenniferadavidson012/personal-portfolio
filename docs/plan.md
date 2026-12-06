@@ -9,11 +9,11 @@
 *   **3.3** Create 'style.css'
 ### Phase 4: Testing, Documentation & Closure
 * **4.1** Test navigation links, CSS layout, and Markdown links GitHub Pages URL.
-*  **4.2** Complete  'docs/repositpry.md' and finalize 'README.md'
+*  **4.2** Complete  'docs/retrospective.md' and finalize 'README.md'
 *   **4.3** Submit public GitHub repository link to Canvas.
 
-  ## 2. Rick Analysis (TAME Framework)
-  | Rick| Impact | Action Plan|
+  ## 2. Risk Analysis (TAME Framework)
+  |Risk|Impact|Action|Plan|
   |:---|:---|:---|:---|
   ** Broken relative links** between 'index.html', about.html', and style.css' 
   ** Scope creep** not reading the code right
