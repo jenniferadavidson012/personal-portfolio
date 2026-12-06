@@ -1,8 +1,8 @@
 # Project Retrospective: Personal Portfolio Website
 ## 1. What Went Well? 
 * **Clear Planning: ** Breaking the project down into the scope statement helped make the project come together smoothly.
-* **GitHub Organization: ** Using GitHub and 'doc/'folder make it easy to keep up with everything need for the project.
-*  **Peer Review Feedback: ** Getting feedback from classmate has helped make changes to make sure the project on the right path. 
+* **GitHub Organization: ** Using GitHub and 'doc/'folder make it easy to keep up with everything needed for the project.
+*  **Peer Review Feedback: ** Getting feedback from classmate has helped make changes to make sure the project is on the right path. 
 ## 2. What Went Wrong?
 * **Canvas & Formatting: ** Formatting Markdown tables took extra troubleshooting time.
 * **filename Consistency: ** Keeping track of exact lowercase filenames and double-checking before committing.

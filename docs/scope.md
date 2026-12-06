@@ -22,12 +22,12 @@ education background.
 * Making sure that Project 03 meets the rubric requirements and submitted on **December 9, 2026**. For the porject to have publicly accessible link 'http://github.io'
 ## 5. Scope Boundaries
 ### In Scope
-* Two responsive with HTML and CSS pages('index.html' and about.html')
+* Two responsive with HTML and CSS pages('index.html' and 'about.html')
 * Information about education, experience, and core skills.
 * Files organized in GitHub that is free.
 ### Out of Scope
 * More than two HTML pages
-* Using GitHub only and not to pay for outside website.
+* Using GitHub only and not to pay for outside websites.
 ## 6. Assumptions & Constraints & Resources (PMUPM)
 * **Assumption:** Will have a working personal resume to be able to use.
 * **Constraints:** Must be done by the due date **December 9,2026**
